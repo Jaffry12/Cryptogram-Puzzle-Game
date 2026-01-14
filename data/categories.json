@@ -1,0 +1,39 @@
+{
+  "categories": [
+    {
+      "id": "general",
+      "name": "General",
+      "description": "Mixed collection of interesting quotes and phrases"
+    },
+    {
+      "id": "quotes",
+      "name": "Famous Quotes",
+      "description": "Inspirational and memorable quotes"
+    },
+    {
+      "id": "proverbs",
+      "name": "Proverbs",
+      "description": "Traditional wisdom and sayings"
+    },
+    {
+      "id": "movie",
+      "name": "Movies & TV",
+      "description": "Iconic lines from entertainment"
+    },
+    {
+      "id": "literature",
+      "name": "Literature",
+      "description": "Classic and modern literary passages"
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "description": "Scientific facts and discoveries"
+    },
+    {
+      "id": "history",
+      "name": "History",
+      "description": "Historical events and quotes"
+    }
+  ]
+}

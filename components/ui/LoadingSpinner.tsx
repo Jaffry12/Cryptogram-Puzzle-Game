@@ -1,0 +1,32 @@
+import React from 'react';
+import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
+import { Colors } from '../../constants/Colors';
+
+interface LoadingSpinnerProps {
+  message?: string;
+  size?: 'small' | 'large';
+}
+
+export function LoadingSpinner({ message, size = 'large' }: LoadingSpinnerProps) {
+  return (
+    <View style={styles.container}>
+      <ActivityIndicator size={size} color={Colors.light.primary} />
+      {message && <Text style={styles.message}>{message}</Text>}
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    padding: 20,
+  },
+  message: {
+    marginTop: 12,
+    fontSize: 16,
+    color: Colors.light.textSecondary,
+    textAlign: 'center',
+  },
+});

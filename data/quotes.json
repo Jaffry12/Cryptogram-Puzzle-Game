@@ -1,0 +1,80 @@
+[
+  {
+    "text": "The only way to do great work is to love what you do",
+    "author": "Steve Jobs",
+    "category": "quotes",
+    "difficulty": "easy"
+  },
+  {
+    "text": "In the middle of difficulty lies opportunity",
+    "author": "Albert Einstein",
+    "category": "quotes",
+    "difficulty": "easy"
+  },
+  {
+    "text": "Life is what happens when you are busy making other plans",
+    "author": "John Lennon",
+    "category": "quotes",
+    "difficulty": "medium"
+  },
+  {
+    "text": "The future belongs to those who believe in the beauty of their dreams",
+    "author": "Eleanor Roosevelt",
+    "category": "quotes",
+    "difficulty": "medium"
+  },
+  {
+    "text": "It is during our darkest moments that we must focus to see the light",
+    "author": "Aristotle",
+    "category": "quotes",
+    "difficulty": "hard"
+  },
+  {
+    "text": "Success is not final failure is not fatal it is the courage to continue that counts",
+    "author": "Winston Churchill",
+    "category": "quotes",
+    "difficulty": "hard"
+  },
+  {
+    "text": "May the Force be with you",
+    "source": "Star Wars",
+    "category": "movie",
+    "difficulty": "easy"
+  },
+  {
+    "text": "I am going to make him an offer he cannot refuse",
+    "source": "The Godfather",
+    "category": "movie",
+    "difficulty": "medium"
+  },
+  {
+    "text": "To be or not to be that is the question",
+    "author": "William Shakespeare",
+    "source": "Hamlet",
+    "category": "literature",
+    "difficulty": "easy"
+  },
+  {
+    "text": "All that glitters is not gold",
+    "category": "proverbs",
+    "difficulty": "easy"
+  },
+  {
+    "text": "A journey of a thousand miles begins with a single step",
+    "author": "Lao Tzu",
+    "category": "proverbs",
+    "difficulty": "medium"
+  },
+  {
+    "text": "Science is not only a disciple of reason but also one of romance and passion",
+    "author": "Stephen Hawking",
+    "category": "science",
+    "difficulty": "hard"
+  },
+  {
+    "text": "History is written by the victors",
+    "author": "Winston Churchill",
+    "category": "history",
+    "difficulty": "easy"
+  }
+]

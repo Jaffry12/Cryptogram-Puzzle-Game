@@ -1,0 +1,17 @@
+{
+  "common": [
+    "THE", "AND", "FOR", "ARE", "BUT", "NOT", "YOU", "ALL", "CAN", "HER",
+    "WAS", "ONE", "OUR", "OUT", "DAY", "GET", "HAS", "HIM", "HIS", "HOW",
+    "ITS", "MAY", "NEW", "NOW", "OLD", "SEE", "TWO", "WAY", "WHO", "BOY"
+  ],
+  "frequent": [
+    "THAT", "WITH", "HAVE", "THIS", "WILL", "YOUR", "FROM", "THEY", "KNOW",
+    "WANT", "BEEN", "GOOD", "MUCH", "SOME", "TIME", "VERY", "WHEN", "COME",
+    "HERE", "JUST", "LIKE", "LONG", "MAKE", "MANY", "OVER", "SUCH", "TAKE"
+  ],
+  "articles": ["THE", "A", "AN"],
+  "pronouns": ["I", "YOU", "HE", "SHE", "IT", "WE", "THEY"],
+  "prepositions": ["IN", "ON", "AT", "TO", "FOR", "OF", "WITH", "FROM"],
+  "conjunctions": ["AND", "BUT", "OR", "SO", "YET"],
+  "auxiliaries": ["IS", "ARE", "WAS", "WERE", "BE", "HAVE", "HAS", "HAD", "DO", "DOES", "DID"]
+}
